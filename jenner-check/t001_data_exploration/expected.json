@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-08T04:43:33.685243Z",
+  "_captured_run_id": "r_c0e3362b76f5441bae0fd9ebc853cc7c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.CREDITCARD has 26 observations and 3 variables.",
+    "NOTE: The data set WORK.LOGAMOUNT has 26 observations and 4 variables.",
+    "NOTE: PROC UNIVARIATE",
+    "NOTE: PROC FREQ"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

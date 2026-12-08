@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_exploration",
+  "source_file": "Data Exploration.sas",
+  "source_blob_sha": "d8947cc50eaa32fed3ae31b143dc6fc7ce34b65a",
+  "source_commit": "5ae38277045cdf9e63f4a556d2df1f316bd7314f",
+  "notes": "Exploratory script on the credit card fraud dataset; the PROC IMPORT of the local creditcard.csv is replaced by a 26-row inline DATALINES sample with the same Time/Amount/Class columns; every other step is unchanged."
+}
